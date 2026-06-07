@@ -1,0 +1,89 @@
+/* ============================================================
+   LINKAR SERVICE — COLOR TOKENS
+   Tecnología a su alcance
+   A futuristic, neon-tech palette: deep purple-black surfaces,
+   neon magenta/purple accents, clean white text.
+   ============================================================ */
+
+:root {
+  /* ---- Base ramp: deep purple-black surfaces ---- */
+  --ink-900: #07030C;   /* deepest void — page backdrop */
+  --ink-850: #0A0410;   /* primary app background */
+  --ink-800: #120718;   /* base surface */
+  --ink-700: #1A0B24;   /* card / panel surface */
+  --ink-600: #241031;   /* raised surface, inputs */
+  --ink-500: #311746;   /* hover surface */
+  --ink-400: #44205E;   /* active / pressed surface */
+
+  /* ---- Borders & dividers ---- */
+  --line-strong: #4A2468;
+  --line:        #34184A;
+  --line-soft:   #241031;
+
+  /* ---- Neon magenta — PRIMARY accent ---- */
+  --neon-50:  #FFE3F4;
+  --neon-100: #FFB8E2;
+  --neon-300: #FF59C7;   /* glow / highlight */
+  --neon-500: #ED1E97;   /* primary brand magenta */
+  --neon-600: #C71683;   /* pressed */
+  --neon-700: #9C0F66;   /* deep */
+
+  /* ---- Purple — SECONDARY accent ---- */
+  --purple-300: #C77BF0;
+  --purple-500: #9A30D1;
+  --purple-600: #7C24AB;
+  --purple-700: #5C1880;
+
+  /* ---- Violet — tertiary / data viz ---- */
+  --violet-400: #8B5CF6;
+  --violet-500: #6E2BC4;
+
+  /* ---- Neutral text ramp ---- */
+  --white:      #FFFFFF;
+  --text-100:   #F4ECFA;   /* near-white headings */
+  --text-300:   #C9B8D6;   /* secondary text */
+  --text-500:   #9A86AB;   /* muted / captions */
+  --text-700:   #6B5A7D;   /* disabled / faint */
+
+  /* ---- Semantic status ---- */
+  --success: #2FD98A;
+  --warning: #FFB22E;
+  --danger:  #FF4D6A;
+  --info:    #3FA9FF;
+
+  /* ============================================================
+     SEMANTIC ALIASES — use these in components
+     ============================================================ */
+  --bg-page:        var(--ink-850);
+  --bg-base:        var(--ink-800);
+  --surface-card:   var(--ink-700);
+  --surface-raised: var(--ink-600);
+  --surface-hover:  var(--ink-500);
+  --surface-active: var(--ink-400);
+
+  --border-default: var(--line);
+  --border-strong:  var(--line-strong);
+  --border-subtle:  var(--line-soft);
+
+  --text-heading:   var(--text-100);
+  --text-body:      var(--text-300);
+  --text-muted:     var(--text-500);
+  --text-disabled:  var(--text-700);
+  --text-on-accent: var(--white);
+
+  --accent:         var(--neon-500);
+  --accent-hover:   var(--neon-300);
+  --accent-press:   var(--neon-600);
+  --accent-2:       var(--purple-500);
+
+  --focus-ring:     var(--neon-300);
+
+  /* ---- Signature neon gradient & glows ---- */
+  --grad-neon:    linear-gradient(120deg, var(--purple-600) 0%, var(--neon-500) 100%);
+  --grad-surface: linear-gradient(160deg, var(--ink-700) 0%, var(--ink-850) 100%);
+  --grad-edge:    linear-gradient(90deg, transparent, var(--neon-500), transparent);
+
+  --glow-neon:    0 0 24px rgba(237, 30, 151, 0.55);
+  --glow-neon-sm: 0 0 12px rgba(237, 30, 151, 0.45);
+  --glow-purple:  0 0 28px rgba(154, 48, 209, 0.45);
+}

@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Brand Accents" subtitle="Neon magenta primary, purple secondary, violet tertiary" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin:0; font-family: var(--font-body); background: var(--bg-page); padding: 20px; }
+  .row { display:flex; gap:14px; flex-wrap:wrap; }
+  .sw { width:150px; border-radius: var(--radius-md); overflow:hidden; border:1px solid var(--border-default); }
+  .chip { height:64px; display:flex; align-items:flex-end; padding:8px; }
+  .meta { padding:8px 10px; background: var(--surface-card); }
+  .name { color: var(--text-heading); font-size:13px; font-weight:600; }
+  .hex { color: var(--text-muted); font-size:11px; font-family: var(--font-mono); margin-top:2px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:var(--neon-500); box-shadow: var(--glow-neon-sm) inset;"></div><div class="meta"><div class="name">Neon Magenta</div><div class="hex">--neon-500 · #ED1E97</div></div></div>
+    <div class="sw"><div class="chip" style="background:var(--neon-300);"></div><div class="meta"><div class="name">Neon Glow</div><div class="hex">--neon-300 · #FF59C7</div></div></div>
+    <div class="sw"><div class="chip" style="background:var(--purple-500);"></div><div class="meta"><div class="name">Purple</div><div class="hex">--purple-500 · #9A30D1</div></div></div>
+    <div class="sw"><div class="chip" style="background:var(--violet-500);"></div><div class="meta"><div class="name">Violet</div><div class="hex">--violet-500 · #6E2BC4</div></div></div>
+    <div class="sw"><div class="chip" style="background:var(--grad-neon);"></div><div class="meta"><div class="name">Neon Gradient</div><div class="hex">--grad-neon</div></div></div>
+  </div>
+</body>
+</html>

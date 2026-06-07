@@ -1,0 +1,21 @@
+<!-- @dsCard group="Spacing" viewport="700x180" name="Elevation & Glow" subtitle="Soft dark shadows + signature neon glow" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin:0; font-family: var(--font-body); background: var(--bg-page); padding: 28px; display:flex; gap:28px; align-items:center; }
+  .item { text-align:center; }
+  .box { width:96px; height:72px; background: var(--surface-card); border:1px solid var(--border-default); border-radius: var(--radius-md); }
+  .lab { font-family: var(--font-mono); font-size:11px; color: var(--text-muted); margin-top:12px; }
+</style>
+</head>
+<body>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-sm)"></div><div class="lab">shadow-sm</div></div>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-md)"></div><div class="lab">shadow-md</div></div>
+  <div class="item"><div class="box" style="box-shadow:var(--shadow-lg)"></div><div class="lab">shadow-lg</div></div>
+  <div class="item"><div class="box" style="box-shadow:var(--glow-neon); border-color:var(--neon-500)"></div><div class="lab">glow-neon</div></div>
+  <div class="item"><div class="box" style="box-shadow:var(--glow-purple); border-color:var(--purple-500)"></div><div class="lab">glow-purple</div></div>
+</body>
+</html>

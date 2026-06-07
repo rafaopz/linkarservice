@@ -1,0 +1,46 @@
+/* ============================================================
+   LINKAR SERVICE — TYPOGRAPHY TOKENS
+   Geometric sans (Montserrat) for everything; Space Grotesk
+   for technical eyebrow labels; JetBrains Mono for specs.
+   ============================================================ */
+
+:root {
+  /* ---- Families ---- */
+  --font-display: 'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  --font-body:    'Montserrat', 'Segoe UI', system-ui, sans-serif;
+  --font-label:   'Space Grotesk', 'Montserrat', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ---- Weights ---- */
+  --fw-regular:  400; /* @kind font */
+  --fw-medium:   500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold:     700; /* @kind font */
+  --fw-black:    800; /* @kind font */
+
+  /* ---- Type scale (1.25 major-third-ish, tuned) ---- */
+  --fs-display-2xl: 72px;
+  --fs-display-xl:  56px;
+  --fs-display-lg:  44px;
+  --fs-h1: 36px;
+  --fs-h2: 28px;
+  --fs-h3: 22px;
+  --fs-h4: 18px;
+  --fs-body-lg: 18px;
+  --fs-body:    16px;
+  --fs-body-sm: 14px;
+  --fs-caption: 13px;
+  --fs-micro:   11px;
+
+  /* ---- Line heights ---- */
+  --lh-tight:   1.05; /* @kind font */
+  --lh-snug:    1.2; /* @kind font */
+  --lh-normal:  1.5; /* @kind font */
+  --lh-relaxed: 1.65; /* @kind font */
+
+  /* ---- Letter spacing ---- */
+  --ls-tight:   -0.02em; /* @kind font */
+  --ls-normal:  0; /* @kind font */
+  --ls-wide:    0.04em; /* @kind font */
+  --ls-label:   0.16em; /* @kind font */  /* eyebrows / tech labels — ALL CAPS */
+}

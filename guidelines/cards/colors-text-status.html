@@ -1,0 +1,33 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Text & Status" subtitle="Neutral text ramp on dark + semantic status colors" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin:0; font-family: var(--font-body); background: var(--bg-page); padding: 20px; display:flex; gap:32px; align-items:center; }
+  .text-stack > div { margin-bottom:6px; }
+  .h { color: var(--text-heading); font-weight:700; font-size:18px; }
+  .b { color: var(--text-body); font-size:15px; }
+  .m { color: var(--text-muted); font-size:13px; }
+  .d { color: var(--text-disabled); font-size:13px; }
+  .status { display:flex; gap:10px; }
+  .dot { display:flex; flex-direction:column; align-items:center; gap:6px; font-size:11px; color:var(--text-muted); font-family:var(--font-mono); }
+  .dot i { width:36px; height:36px; border-radius:var(--radius-pill); display:block; }
+</style>
+</head>
+<body>
+  <div class="text-stack">
+    <div class="h">Heading — text-100</div>
+    <div class="b">Body copy — text-300</div>
+    <div class="m">Muted caption — text-500</div>
+    <div class="d">Disabled — text-700</div>
+  </div>
+  <div class="status">
+    <div class="dot"><i style="background:var(--success)"></i>success</div>
+    <div class="dot"><i style="background:var(--warning)"></i>warning</div>
+    <div class="dot"><i style="background:var(--danger)"></i>danger</div>
+    <div class="dot"><i style="background:var(--info)"></i>info</div>
+  </div>
+</body>
+</html>

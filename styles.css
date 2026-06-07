@@ -1,0 +1,10 @@
+/* ============================================================
+   LINKAR SERVICE — DESIGN SYSTEM ENTRY POINT
+   "Tecnología a su alcance"
+   Consumers link THIS file. Imports only — no rules here.
+   ============================================================ */
+
+@import url("tokens/fonts.css");
+@import url("tokens/colors.css");
+@import url("tokens/typography.css");
+@import url("tokens/spacing.css");
