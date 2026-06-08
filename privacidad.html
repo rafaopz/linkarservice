@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Política de Privacidad — Linkar Service</title>
+<meta name="description" content="Política de Privacidad de Linkar Service: cómo recolectamos, usamos y protegemos tus datos personales, incluyendo las comunicaciones a través de WhatsApp." />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  /* ===== Navy / indigo professional theme (matches index.html) ===== */
+  :root {
+    --ink-900: #08070F;
+    --ink-850: #0E0C18;
+    --ink-800: #141226;
+    --ink-700: #1A1733;
+    --ink-600: #221E42;
+    --ink-500: #2B2656;
+    --ink-400: #353072;
+    --line-soft:   #1B1937;
+    --line:        #2A2750;
+    --line-strong: #3A3672;
+    --neon-300: #5E97FF;
+    --neon-500: #3B7DF6;
+    --neon-600: #2A5FCC;
+    --purple-300: #8FA6F2;
+    --purple-500: #4257C9;
+    --grad-neon: linear-gradient(120deg, #2F57C9 0%, #3B7DF6 100%);
+    --glow-neon:    0 0 24px rgba(59,125,246,0.45);
+    --glow-neon-sm: 0 0 12px rgba(59,125,246,0.38);
+    --glow-purple:  0 0 28px rgba(66,87,201,0.40);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--ink-850);
+    color: var(--text-body);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--neon-500); color: #fff; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  h1, h2, h3, p { margin: 0; }
+
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 32px; }
+
+  .eyebrow {
+    font-family: var(--font-label);
+    font-size: 12px; font-weight: 700;
+    letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--neon-300);
+    display: inline-flex; align-items: center; gap: 10px;
+  }
+  .eyebrow::before {
+    content: ""; width: 26px; height: 1px; background: var(--neon-500); display: inline-block;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(10, 4, 16, 0.7);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 74px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { height: 34px; }
+  .brand .name { font-family: var(--font-display); font-weight: 800; font-size: 15px; letter-spacing: 0.04em; color: var(--text-heading); line-height: 1; }
+  .brand .tag { font-family: var(--font-label); font-size: 8.5px; letter-spacing: 0.22em; color: var(--text-muted); margin-top: 4px; }
+  nav.links { display: flex; align-items: center; gap: 4px; }
+  nav.links a {
+    font-size: 14px; font-weight: 500; color: var(--text-300);
+    padding: 9px 16px; border-radius: var(--radius-pill);
+    transition: color var(--dur-base) var(--ease-out);
+  }
+  nav.links a:hover { color: var(--text-heading); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    font-family: var(--font-body); font-weight: 700; font-size: 14px;
+    border-radius: var(--radius-pill); cursor: pointer; border: 1px solid transparent;
+    transition: transform var(--dur-fast) var(--ease-out), background var(--dur-base), border-color var(--dur-base), color var(--dur-base);
+    white-space: nowrap;
+  }
+  .btn svg { width: 17px; height: 17px; }
+  .btn-primary { background: var(--neon-500); color: #fff; height: 46px; padding: 0 22px; }
+  .btn-primary:hover { background: var(--neon-300); transform: translateY(-1px); }
+  .btn-ghost { background: transparent; color: var(--text-heading); height: 46px; padding: 0 22px; border-color: var(--border-strong); }
+  .btn-ghost:hover { border-color: var(--neon-500); color: var(--neon-300); }
+  .btn-sm { height: 40px; padding: 0 18px; font-size: 13px; }
+  .header-cta { display: inline-flex; }
+  .menu-toggle { display: none; background: none; border: none; color: var(--text-heading); cursor: pointer; }
+
+  /* ---------- Page hero ---------- */
+  .doc-hero { position: relative; padding: 72px 0 40px; overflow: hidden; }
+  .doc-hero-glow {
+    position: absolute; top: -180px; right: -120px; width: 560px; height: 560px;
+    background: radial-gradient(circle, rgba(59,125,246,0.20), transparent 62%);
+    pointer-events: none; filter: blur(20px);
+  }
+  .doc-hero h1 {
+    position: relative;
+    font-family: var(--font-display); font-weight: 800;
+    font-size: clamp(34px, 4.4vw, 52px); line-height: 1.06; letter-spacing: -0.025em;
+    color: var(--text-heading); margin-top: 22px;
+  }
+  .doc-hero .updated { position: relative; margin-top: 18px; font-size: 14px; color: var(--text-muted); }
+  .doc-hero .updated b { color: var(--text-100); font-weight: 600; }
+
+  /* ---------- Document body ---------- */
+  .doc { padding: 12px 0 96px; }
+  .doc-grid { display: grid; grid-template-columns: 240px 1fr; gap: 56px; align-items: start; }
+
+  .toc {
+    position: sticky; top: 98px;
+    background: var(--ink-800); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg); padding: 22px;
+  }
+  .toc h4 { font-family: var(--font-label); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 14px; font-weight: 700; }
+  .toc a { display: block; font-size: 13.5px; color: var(--text-300); padding: 7px 0; line-height: 1.4; border-bottom: 1px solid var(--border-subtle); transition: color var(--dur-base), padding-left var(--dur-base); }
+  .toc a:last-child { border-bottom: none; }
+  .toc a:hover { color: var(--neon-300); padding-left: 5px; }
+
+  .doc-content { max-width: 760px; }
+  .doc-content .lead {
+    font-size: 17px; line-height: 1.7; color: var(--text-300);
+    padding: 22px 24px; background: var(--ink-800);
+    border: 1px solid var(--border-default); border-left: 3px solid var(--neon-500);
+    border-radius: var(--radius-md); margin-bottom: 8px;
+  }
+  .doc-content section { padding: 34px 0; border-top: 1px solid var(--border-subtle); }
+  .doc-content section:first-of-type { border-top: none; }
+  .doc-content h2 {
+    font-family: var(--font-display); font-weight: 800;
+    font-size: clamp(22px, 2.6vw, 28px); line-height: 1.18; letter-spacing: -0.015em;
+    color: var(--text-heading); scroll-margin-top: 98px;
+    display: flex; align-items: baseline; gap: 12px;
+  }
+  .doc-content h2 .n { font-family: var(--font-mono); font-size: 14px; color: var(--neon-300); flex: none; }
+  .doc-content h3 { font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--text-100); margin-top: 22px; }
+  .doc-content p { font-size: 15.5px; line-height: 1.72; color: var(--text-muted); margin-top: 14px; }
+  .doc-content p a, .doc-content li a { color: var(--neon-300); text-decoration: underline; text-underline-offset: 2px; }
+  .doc-content p a:hover, .doc-content li a:hover { color: var(--neon-500); }
+  .doc-content ul { margin: 14px 0 0; padding-left: 0; list-style: none; }
+  .doc-content li { position: relative; font-size: 15.5px; line-height: 1.7; color: var(--text-muted); padding: 6px 0 6px 26px; }
+  .doc-content li::before {
+    content: ""; position: absolute; left: 4px; top: 14px;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--neon-500);
+  }
+  .doc-content li b { color: var(--text-100); font-weight: 600; }
+  .doc-content strong { color: var(--text-100); font-weight: 600; }
+
+  .callout {
+    margin-top: 18px; padding: 20px 22px;
+    background: linear-gradient(120deg, rgba(59,125,246,0.10), transparent 70%);
+    border: 1px solid var(--border-strong); border-radius: var(--radius-md);
+  }
+  .callout p { margin-top: 0; color: var(--text-300); }
+  .callout p + p { margin-top: 10px; }
+
+  .contact-box {
+    margin-top: 22px; padding: 26px;
+    background: var(--ink-800); border: 1px solid var(--border-default);
+    border-radius: var(--radius-lg);
+  }
+  .contact-box .row { display: flex; align-items: center; gap: 12px; padding: 10px 0; }
+  .contact-box .row .ic { color: var(--neon-300); flex: none; }
+  .contact-box .row .ic svg { width: 18px; height: 18px; }
+  .contact-box .row span.v { font-size: 15px; color: var(--text-100); }
+
+  /* ---------- Footer ---------- */
+  footer { border-top: 1px solid var(--border-subtle); padding: 56px 0 36px; background: var(--ink-900); }
+  .foot-top { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+  .foot-brand { max-width: 320px; }
+  .foot-brand p { font-size: 14px; line-height: 1.6; color: var(--text-muted); margin-top: 16px; }
+  .foot-cols { display: flex; gap: 64px; }
+  .foot-col h4 { font-family: var(--font-label); font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 14px; font-weight: 700; }
+  .foot-col a { display: block; font-size: 14px; color: var(--text-300); margin-bottom: 10px; transition: color var(--dur-base); }
+  .foot-col a:hover { color: var(--neon-300); }
+  .foot-bottom { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--border-subtle); }
+  .foot-bottom span { font-size: 12.5px; color: var(--text-700); }
+  .foot-bottom .mono { font-family: var(--font-mono); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    nav.links, .header-cta { display: none; }
+    .menu-toggle { display: inline-flex; }
+    .doc-grid { grid-template-columns: 1fr; gap: 28px; }
+    .toc { position: static; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 20px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html#inicio" aria-label="Linkar Service inicio">
+        <img src="assets/logos/linkar-lion-white.png" alt="Linkar Service" />
+        <span>
+          <span class="name">LINKAR SERVICE</span>
+          <span class="tag" style="display:block;">TECNOLOGÍA A SU ALCANCE</span>
+        </span>
+      </a>
+      <nav class="links">
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+      <a href="index.html#contacto" class="btn btn-primary btn-sm header-cta">Solicitar cotización</a>
+      <button class="menu-toggle" aria-label="Volver al inicio" onclick="window.location.href='index.html'">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ DOC HERO ============ -->
+  <section class="doc-hero">
+    <div class="doc-hero-glow"></div>
+    <div class="wrap">
+      <span class="eyebrow">Legal</span>
+      <h1>Política de Privacidad</h1>
+      <p class="updated">Última actualización: <b>8 de junio de 2026</b></p>
+    </div>
+  </section>
+
+  <!-- ============ DOC BODY ============ -->
+  <section class="doc">
+    <div class="wrap doc-grid">
+
+      <!-- Table of contents -->
+      <aside class="toc">
+        <h4>Contenido</h4>
+        <a href="#intro">Introducción</a>
+        <a href="#responsable">Responsable del tratamiento</a>
+        <a href="#datos">Datos que recolectamos</a>
+        <a href="#uso">Cómo usamos tus datos</a>
+        <a href="#whatsapp">WhatsApp y mensajería</a>
+        <a href="#base-legal">Base legal y consentimiento</a>
+        <a href="#comparticion">Compartición de datos</a>
+        <a href="#retencion">Conservación de datos</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#derechos">Tus derechos</a>
+        <a href="#menores">Menores de edad</a>
+        <a href="#cambios">Cambios a esta política</a>
+        <a href="#contacto-legal">Contacto</a>
+      </aside>
+
+      <!-- Content -->
+      <div class="doc-content">
+        <p class="lead">
+          En <strong>Linkar Service</strong> respetamos tu privacidad y nos comprometemos a proteger los datos
+          personales que compartes con nosotros. Esta Política de Privacidad explica qué información recolectamos,
+          cómo la usamos, con quién la compartimos y los derechos que tienes sobre ella, incluyendo las
+          comunicaciones que mantenemos contigo a través de <strong>WhatsApp</strong>.
+        </p>
+
+        <section id="intro">
+          <h2><span class="n">01</span> Introducción</h2>
+          <p>
+            Esta Política de Privacidad aplica a nuestro sitio web, a nuestros canales de contacto y a las
+            comunicaciones que realizamos a través de la plataforma de mensajería WhatsApp (operada por Meta
+            Platforms, Inc.). Al utilizar nuestros servicios o comunicarte con nosotros, aceptas las prácticas
+            descritas en este documento.
+          </p>
+        </section>
+
+        <section id="responsable">
+          <h2><span class="n">02</span> Responsable del tratamiento</h2>
+          <p>El responsable del tratamiento de tus datos personales es:</p>
+          <ul>
+            <li><b>Empresa:</b> Linkar Service</li>
+            <li><b>Actividad:</b> Cámaras de seguridad, cerco eléctrico, redes y computación</li>
+            <li><b>Ubicación:</b> La Guaira y Caracas, Venezuela</li>
+            <li><b>Correo:</b> <a href="mailto:linkarservice@gmail.com">linkarservice@gmail.com</a></li>
+            <li><b>WhatsApp:</b> <a href="https://wa.me/584142516461" target="_blank" rel="noreferrer">+58 414-2516461</a></li>
+          </ul>
+        </section>
+
+        <section id="datos">
+          <h2><span class="n">03</span> Datos que recolectamos</h2>
+          <p>Recolectamos únicamente los datos necesarios para atender tus solicitudes y prestar nuestros servicios:</p>
+          <ul>
+            <li><b>Datos de identificación y contacto:</b> nombre, número de teléfono, dirección de correo electrónico.</li>
+            <li><b>Contenido de las comunicaciones:</b> los mensajes, imágenes o archivos que nos envías por WhatsApp, correo o el formulario de contacto.</li>
+            <li><b>Información del servicio solicitado:</b> tipo de servicio de interés, descripción de tu necesidad y, cuando aplique, la dirección de instalación.</li>
+            <li><b>Datos técnicos básicos:</b> información estándar generada al navegar nuestro sitio web (por ejemplo, tipo de dispositivo o navegador), cuando corresponda.</li>
+          </ul>
+          <p>No solicitamos ni almacenamos datos sensibles ni información financiera a través de WhatsApp o de nuestro sitio web.</p>
+        </section>
+
+        <section id="uso">
+          <h2><span class="n">04</span> Cómo usamos tus datos</h2>
+          <p>Usamos tus datos personales para las siguientes finalidades:</p>
+          <ul>
+            <li>Responder a tus consultas y solicitudes de cotización.</li>
+            <li>Coordinar visitas, instalaciones, soporte técnico y postventa.</li>
+            <li>Enviarte información relacionada con el servicio que solicitaste (presupuestos, confirmaciones, recordatorios).</li>
+            <li>Mejorar la calidad de nuestra atención y de nuestros servicios.</li>
+            <li>Cumplir con obligaciones legales aplicables.</li>
+          </ul>
+          <p>No vendemos, alquilamos ni comercializamos tus datos personales con terceros.</p>
+        </section>
+
+        <section id="whatsapp">
+          <h2><span class="n">05</span> WhatsApp y mensajería</h2>
+          <p>
+            Utilizamos <strong>WhatsApp</strong> como uno de nuestros canales de comunicación. Cuando nos escribes
+            o aceptas recibir mensajes nuestros por WhatsApp, tratamos tu número de teléfono y el contenido de la
+            conversación con el único fin de atenderte.
+          </p>
+          <div class="callout">
+            <p><strong>Importante:</strong> WhatsApp es un servicio operado por Meta Platforms, Inc. El uso de WhatsApp también está sujeto a la
+            <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noreferrer">Política de Privacidad de WhatsApp</a>.
+            Te recomendamos revisarla para entender cómo Meta procesa la información dentro de la plataforma.</p>
+            <p><strong>Mensajes y consentimiento:</strong> solo te enviaremos mensajes relacionados con los servicios que solicitaste o con tu autorización previa. No enviamos publicidad masiva no solicitada (spam).</p>
+            <p><strong>Cómo dejar de recibir mensajes (opt-out):</strong> puedes pedirnos en cualquier momento que dejemos de contactarte respondiendo <b>"BAJA"</b> o <b>"STOP"</b> en la conversación de WhatsApp, o escribiéndonos a <a href="mailto:linkarservice@gmail.com">linkarservice@gmail.com</a>. Atenderemos tu solicitud a la brevedad.</p>
+          </div>
+        </section>
+
+        <section id="base-legal">
+          <h2><span class="n">06</span> Base legal y consentimiento</h2>
+          <p>Tratamos tus datos sobre las siguientes bases:</p>
+          <ul>
+            <li><b>Tu consentimiento:</b> otorgado al contactarnos voluntariamente o al aceptar recibir comunicaciones nuestras.</li>
+            <li><b>Ejecución de un servicio:</b> cuando los datos son necesarios para atender tu solicitud o prestar el servicio contratado.</li>
+            <li><b>Obligaciones legales:</b> cuando la ley nos exija conservar o tratar determinada información.</li>
+          </ul>
+        </section>
+
+        <section id="comparticion">
+          <h2><span class="n">07</span> Compartición de datos</h2>
+          <p>Podemos compartir tus datos únicamente en los siguientes casos:</p>
+          <ul>
+            <li><b>Proveedores de servicio:</b> plataformas que nos ayudan a operar, como WhatsApp/Meta para la mensajería, bajo sus propias políticas de privacidad.</li>
+            <li><b>Personal autorizado:</b> miembros de nuestro equipo que necesitan los datos para atenderte.</li>
+            <li><b>Requerimientos legales:</b> cuando una autoridad competente lo solicite conforme a la ley.</li>
+          </ul>
+          <p>En ningún caso vendemos tu información a terceros con fines comerciales.</p>
+        </section>
+
+        <section id="retencion">
+          <h2><span class="n">08</span> Conservación de datos</h2>
+          <p>
+            Conservamos tus datos personales solo durante el tiempo necesario para cumplir las finalidades
+            descritas en esta política, atender garantías y soporte, y cumplir obligaciones legales. Cuando ya no
+            sean necesarios, los eliminamos o anonimizamos de forma segura.
+          </p>
+        </section>
+
+        <section id="seguridad">
+          <h2><span class="n">09</span> Seguridad</h2>
+          <p>
+            Aplicamos medidas técnicas y organizativas razonables para proteger tus datos frente a accesos no
+            autorizados, pérdida o uso indebido. Ninguna transmisión por internet es 100% segura, pero trabajamos
+            para mantener tu información protegida en todo momento.
+          </p>
+        </section>
+
+        <section id="derechos">
+          <h2><span class="n">10</span> Tus derechos</h2>
+          <p>En relación con tus datos personales, tienes derecho a:</p>
+          <ul>
+            <li><b>Acceder</b> a la información que tenemos sobre ti.</li>
+            <li><b>Rectificar</b> datos inexactos o incompletos.</li>
+            <li><b>Eliminar</b> tus datos cuando ya no sean necesarios.</li>
+            <li><b>Oponerte</b> o <b>retirar tu consentimiento</b> al tratamiento o a recibir mensajes.</li>
+          </ul>
+          <p>Para ejercer cualquiera de estos derechos, escríbenos a <a href="mailto:linkarservice@gmail.com">linkarservice@gmail.com</a> o por WhatsApp al <a href="https://wa.me/584142516461" target="_blank" rel="noreferrer">+58 414-2516461</a>.</p>
+        </section>
+
+        <section id="menores">
+          <h2><span class="n">11</span> Menores de edad</h2>
+          <p>
+            Nuestros servicios están dirigidos a personas mayores de edad. No recolectamos de forma intencionada
+            datos de menores. Si crees que un menor nos ha proporcionado datos, contáctanos para eliminarlos.
+          </p>
+        </section>
+
+        <section id="cambios">
+          <h2><span class="n">12</span> Cambios a esta política</h2>
+          <p>
+            Podemos actualizar esta Política de Privacidad para reflejar cambios en nuestros servicios o en la
+            normativa aplicable. Publicaremos la versión vigente en esta página, indicando la fecha de la última
+            actualización en la parte superior.
+          </p>
+        </section>
+
+        <section id="contacto-legal">
+          <h2><span class="n">13</span> Contacto</h2>
+          <p>Si tienes preguntas sobre esta Política de Privacidad o sobre el tratamiento de tus datos, contáctanos:</p>
+          <div class="contact-box">
+            <div class="row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <span class="v">linkarservice@gmail.com</span>
+            </div>
+            <div class="row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-3 2a14 14 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+              <span class="v">+58 414-2516461 (WhatsApp)</span>
+            </div>
+            <div class="row">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <span class="v">La Guaira · Caracas, Venezuela</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a class="brand" href="index.html#inicio">
+            <img src="assets/logos/linkar-lion-white.png" alt="Linkar Service" style="height:40px;" />
+            <span>
+              <span class="name">LINKAR SERVICE</span>
+              <span class="tag" style="display:block;">TECNOLOGÍA A SU ALCANCE</span>
+            </span>
+          </a>
+          <p>Profesionales en cámaras de seguridad, cerco eléctrico, computación y redes en La Guaira y Caracas.</p>
+        </div>
+        <div class="foot-cols">
+          <div class="foot-col">
+            <h4>Servicios</h4>
+            <a href="index.html#servicios">Cámaras de seguridad</a>
+            <a href="index.html#servicios">Cerco eléctrico</a>
+            <a href="index.html#servicios">Redes</a>
+            <a href="index.html#servicios">Computación</a>
+          </div>
+          <div class="foot-col">
+            <h4>Legal</h4>
+            <a href="privacidad.html">Política de Privacidad</a>
+            <a href="index.html#contacto">Contacto</a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 Linkar Service. Todos los derechos reservados.</span>
+        <span class="mono">#LaGuaira #Caracas</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
